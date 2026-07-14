@@ -1,0 +1,20 @@
+# macOS and editor artifacts
+.DS_Store
+*~
+*.swp
+
+# MATLAB generated files
+*.asv
+*.autosave
+slprj/
+codegen/
+
+# Native build intermediates
+*.o
+*.obj
+*.log
+
+# Locally compiled MATLAB binaries. Existing tracked binaries remain in
+# history; this prevents accidental additions for new platforms/builds.
+*.mex*
+
